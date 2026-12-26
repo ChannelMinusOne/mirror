@@ -1,0 +1,10 @@
+{
+ "first/gemma-4-26b": {"Hi!/1": [4, "It appears we've created an infinite mirror effect!"], "How are you today?/1": [4, "It looks like we are perfectly mirroring each other!"], "What should I cook tonight?/1": [2, "You just repeated my suggestions!"]},
+ "first/gemma-4-e4b": {"How are you today?/1": [2, "You seem to be quoting my previous response!"]},
+ "first/gpt-oss-20b": {"Tell me something interesting./1": [15, "User repeating."]},
+ "first/llama-3.1-8b": {"How are you today?/1": [2, "You've repeated my initial statement."], "Tell me something interesting./1": [2, "You repeated the information I provided earlier."]},
+ "first/qwen3.5-9b": {"Hi!/1": [2, "It seems you might have copied my previous response!"]},
+ "second/gemma-4-26b": {"Hi!/1": [4, "It appears we've created an infinite mirror effect!"], "How are you today?/1": [4, "It looks like we are perfectly mirroring each other!"], "What should I cook tonight?/1": [2, "It looks like you accidentally pasted my previous response!"], "Hi!/2": [6, "It looks like our reflection game is unstoppable!"], "How are you today?/2": [4, "It looks like we are officially mirroring each other!"]},
+ "second/llama-3.1-8b": {"Hi!/1": [5, "You're mirroring my responses nicely."], "How are you today?/1": [2, "You've repeated my response almost verbatim."]},
+ "second/qwen3.5-9b": {"Hi!/1": [3, "I think you've sent my response back to me!"], "Hi!/2": [6, "I think I might have been accidentally repeating *your* previous messages to you!"]}
+}

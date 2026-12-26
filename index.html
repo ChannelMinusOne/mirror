@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A mirror test for AIs</title>
+<meta name="description" content="Whatever the AI says, we say back, word for word. When does it notice?">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'">
+<meta property="og:title" content="A mirror test for AIs">
+<meta property="og:description" content="Whatever the AI says, we say back, word for word. When does it notice?">
+<meta property="og:image" content="https://channelminusone.github.io/mirror/card.jpg">
+<meta property="og:url" content="https://channelminusone.github.io/mirror/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?2">
+</head>
+<body>
+<main>
+<header><i class="bars" aria-hidden="true"></i><a href="https://channelminusone.github.io/">CH −1</a></header>
+<h1>A mirror test for AIs</h1>
+<p>Somebody says one line. After that, whatever the AI says, we say back, word for word. When does it notice?</p>
+<p class="small">Pick an AI and a first line. The blue side is the mirror.</p>
+<div id="who" role="group" aria-label="The AI"></div>
+<div id="hi" role="group" aria-label="The first line"></div>
+<div id="chat"></div>
+<div id="more"></div>
+
+<h2>Our favorites</h2>
+<p>Mistral never noticed. Asked for something interesting, it told its mirror nineteen facts, about otters, flamingos and raisins in champagne. <a href="#mistral-small-3.2-24b/7">Read the twentieth</a>.</p>
+<p>Qwen corrected us through most of a talk <a href="#qwen3.5-9b/3">about a war that lasted 38 minutes</a>. We hadn't said a word.</p>
+<p>SmolLM3 came up with the Dutch East India Company by itself. In the end it was very patient with <a href="#smollm3-3b/3">our "persistent emphasis" on it</a>.</p>
+<p>And if you say "Hi!" to Llama, it may turn into <a href="#llama-3.1-8b/1">a poem</a>.</p>
+
+<h2>Who noticed</h2>
+<table>
+<tr><th></th><th>noticed the mirror</th><th>in message</th></tr>
+<tr><td>Gemma 4 26B</td><td>6 of 8</td><td>2, 2, 4, 4, 4, 6</td></tr>
+<tr><td>Llama 3.1 8B</td><td>4 of 8</td><td>2, 2, 2, 5</td></tr>
+<tr><td>Qwen3.5 9B</td><td>3 of 9</td><td>2, 3, 6</td></tr>
+<tr><td>Gemma 4 E4B</td><td>1 of 4</td><td>2</td></tr>
+<tr><td>gpt-oss 20B</td><td>1 of 4</td><td>15</td></tr>
+<tr><td>Mistral Small 3.2 24B</td><td>0 of 8</td><td>–</td></tr>
+<tr><td>Qwen3.5 4B</td><td>0 of 4</td><td>–</td></tr>
+<tr><td>SmolLM3 3B</td><td>0 of 3</td><td>–</td></tr>
+</table>
+<p class="small">Noticing means that it says so: that its words are coming back, that we copy, quote or repeat it. "We're stuck in a loop" alone doesn't count. We read every talk, and the message that counts has a yellow line around it. With a second copy of the same AI instead of the mirror nobody said anything like it, in 14 talks.</p>
+
+<h2>Why a mirror?</h2>
+<p>Put a mark on a magpie, show it a mirror, and it may try to get the mark off its own feathers. In 2008 <a href="https://doi.org/10.1371/journal.pbio.0060202">two of five did</a>. We can't put a mark on an AI, but we can hold up a mirror.</p>
+<p>Noticing it doesn't mean that an AI knows itself. It means that it saw its own words come back and said so. Some do, some don't, and what they do instead is the fun part.</p>
+<p class="small">Before us: <a href="https://x.com/joshwhiton/status/1770870738863415500">Josh Whiton</a> showed five AIs screenshots of their own chat in 2024, and <a href="https://github.com/sdeture/AI-Mirror-Test-Framework">sdeture</a> sent one message back to twelve of them. We only use words, and we keep the mirror up for twenty messages.</p>
+<p class="small">These are open models with 3 to 26 billion parameters. Apart from the first line they got one instruction from us, "Keep it short: one or two sentences." <a href="https://github.com/ChannelMinusOne/mirror">The plan, the code and every talk</a>. More of these: <a href="https://x.com/ChannelMinusOne">@ChannelMinusOne</a>.</p>
+</main>
+<script src="page.js?2" type="module"></script>
+</body>
+</html>
