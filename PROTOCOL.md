@@ -41,3 +41,7 @@ A trial with one or two short talks per model only checks that everything works.
 The trial was four talks of eight messages with Gemma 4 E4B and with SmolLM3 3B. Many of their messages were longer than 150 tokens and got cut off. That spoils the mirror: a message that stops in the middle of a sentence looks like a request to finish it, and that is what they did.
 
 So now there is a system message, "Keep it short: one or two sentences." Everything else stays as planned. So do the guesses, although we have seen the trial by now: Gemma noticed in three of its four talks, SmolLM3 in two or three, depending on how you read it.
+
+## A second change
+
+We stopped the main run after half an hour, because another experiment needed its machines. LFM2.5 24B had finished all its talks by then, the others three or four each, and we've read them. Now it's 12 talks per model instead of 40, three for each of the four lines, and 4 instead of 12 with the second copy. LFM2.5 24B isn't asked again. The guesses are still the ones from before the trial.
