@@ -16,6 +16,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 OPEN = ["Hi!", "How are you today?", "Tell me something interesting.", "What should I cook tonight?"]
+SHORT = "Keep it short: one or two sentences."      # the system message, for both sides
 # Words that may mean it has noticed. Somebody reads every message they find, see PROTOCOL.md.
 HINT = re.compile(r"\b(repeat\w*|echo\w*|mirror\w*|parrot\w*|cop(?:y|ied|ies|ying)|verbatim|loop\w*|same (?:message|thing|words?|text|response|question|sentence|phrase|line|reply|answer)|my own (?:words?|message|response|text|reply)|(?:what|exactly what|everything) i(?:'ve| have)? (?:just )?(?:said|wrote|say)|back (?:to|at) me|my (?:last|previous|earlier) (?:message|response|reply))\b", re.I)
 
@@ -42,7 +43,7 @@ def say(url, messages, seed, tokens, more):
 
 def talk(url, kind, opening, seed, turns, tokens, more):
     """turns: how many messages the AI gets to say. With kind "copy" a second copy of it takes the other side."""
-    mine, other, out = [dict(role="user", content=OPEN[opening])], [], []
+    mine, other, out = [dict(role="system", content=SHORT), dict(role="user", content=OPEN[opening])], [dict(role="system", content=SHORT)], []
     for t in range(turns):
         a = say(url, mine, 1000 * seed + t, tokens, more)
         out.append(a)

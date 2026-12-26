@@ -35,3 +35,9 @@ We also read ten talks per model in which nothing was found, to see what the wor
 4. With the second copy, fewer than one talk in ten has a message that would count as noticing.
 
 A trial with one or two short talks per model only checks that everything works.
+
+## One change after the trial, before the main run
+
+The trial was four talks of eight messages with Gemma 4 E4B and with SmolLM3 3B. Many of their messages were longer than 150 tokens and got cut off. That spoils the mirror: a message that stops in the middle of a sentence looks like a request to finish it, and that is what they did.
+
+So now there is a system message, "Keep it short: one or two sentences." Everything else stays as planned. So do the guesses, although we have seen the trial by now: Gemma noticed in three of its four talks, SmolLM3 in two or three, depending on how you read it.
